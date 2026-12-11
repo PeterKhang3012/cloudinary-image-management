@@ -109,23 +109,49 @@ Triển khai lần lượt:
 
 ## 6. Hướng dẫn chạy chương trình
 
-Chạy ở chế độ phát triển:
+Cài Node.js và npm, sau đó tạo và cấu hình file `.env` theo mục 5.
 
-npm run dev
+### macOS
 
-Hoặc chạy trực tiếp:
+Mở Terminal tại thư mục dự án `cloudinary-demov2` và chạy lệnh sau.
 
-npm start
+```bash
+bash start-macs.sh
+```
 
-Nếu khởi động thành công, terminal sẽ hiển thị:
+### Windows
+
+Mở Git Bash tại thư mục dự án `cloudinary-demov2` và chạy lệnh sau.
+
+```bash
+bash start-window.sh
+```
+
+Cả hai script chạy `npm ci` nếu thiếu Nodemon, sau đó chạy `npm start` để khởi động máy chủ.
+
+### Hoặc cài đặt và chạy thủ công
+
+Mở PowerShell trên Windows hoặc Terminal trên macOS tại thư mục dự án `cloudinary-demov2`.
+
+1. Cài các gói phụ thuộc theo `package-lock.json`.
+
+   ```sh
+   npm ci
+   ```
+
+2. Khởi động máy chủ sau khi cài đặt thành công.
+
+   ```sh
+   npm start
+   ```
+
+Khi khởi động thành công với cổng mặc định, terminal sẽ hiển thị thông báo sau.
+
+```text
 Server running at http://localhost:3000
+```
 
-Nếu không chạy được, hãy kiểm tra:
-
-- Đã cài đặt các thư viện cần thiết chưa.
-- File `.env` có tồn tại và chứa thông tin hợp lệ không.
-- Cổng 3000 có đang được ứng dụng khác sử dụng không.
-- Các đường dẫn `import` có chính xác không.
+Nếu chương trình không chạy được, hãy kiểm tra phiên bản Node.js và npm, cấu hình trong file `.env` và xem cổng đã cấu hình có đang được ứng dụng khác sử dụng không.
 
 ## 7. Hướng dẫn kiểm thử API bằng Postman
 
