@@ -111,26 +111,6 @@ Triển khai lần lượt:
 
 Cài Node.js và npm, sau đó tạo và cấu hình file `.env` theo mục 5.
 
-### macOS
-
-Mở Terminal tại thư mục dự án `cloudinary-demov2` và chạy lệnh sau.
-
-```bash
-bash start-macs.sh
-```
-
-### Windows
-
-Mở Git Bash tại thư mục dự án `cloudinary-demov2` và chạy lệnh sau.
-
-```bash
-bash start-window.sh
-```
-
-Cả hai script chạy `npm ci` nếu thiếu Nodemon, sau đó chạy `npm start` để khởi động máy chủ.
-
-### Hoặc cài đặt và chạy thủ công
-
 Mở PowerShell trên Windows hoặc Terminal trên macOS tại thư mục dự án `cloudinary-demov2`.
 
 1. Cài các gói phụ thuộc theo `package-lock.json`.
